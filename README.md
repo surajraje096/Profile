@@ -1,60 +1,21 @@
-# Hi, I’m Suraj 👋
-I'm an AI developer focused on building production-ready ML systems, especially in NLP and computer vision. I enjoy moving models from research to production, building reproducible pipelines, and optimizing inference.
+# Suraj Patil
 
-[🔭] Currently: building an end-to-end NLP pipeline for document understanding  
-[🌱] Learning: model distillation and efficient transformers  
-[💬] Ask me about: PyTorch, model deployment, MLOps, data pipelines  
-[📫] Reach me: suraj@example.com · [LinkedIn](https://www.linkedin.com/in/your-linkedin) · [Twitter](https://twitter.com/your-twitter)
+I build and practice software projects across test automation, APIs, and web applications. My repositories include Java/Selenium and Playwright suites, Cucumber BDD examples, and React, Node.js, and Python projects.
 
----
+## Areas of work
 
-## 🧰 Tech & Tools
-- Languages: Python, Bash, SQL
-- ML: PyTorch, TensorFlow, Hugging Face Transformers, scikit-learn
-- Data: Pandas, NumPy, DVC
-- MLOps / Deployment: Docker, Kubernetes, AWS (SageMaker/Lambda/EC2), MLflow, GitHub Actions
-- Other: ONNX, FastAPI, Flask, Redis
+- Browser automation with Selenium WebDriver and Playwright
+- API testing, Cucumber BDD, TestNG, and test reporting
+- Java programming and unit-testing examples
+- React, TypeScript, Node.js, and CRUD application prototypes
 
----
+## Selected repositories
 
-## 🚀 Selected Projects
-### DocFormer — Document understanding pipeline
-- Built an OCR → layout-aware transformer pipeline to extract structured data from scanned forms.
-- Components: Tesseract/CRAFT OCR, layout transformer, FastAPI inference server, Docker + K8s deployment.
-- Repo: /replace-with-repo-link
+- [Playwright-Agentic-AI-MVC-Server](https://github.com/surajraje096/Playwright-Agentic-AI-MVC-Server) — Playwright UI and API tests in JavaScript and TypeScript
+- [Testng_project](https://github.com/surajraje096/Testng_project) — TestNG examples for groups, data providers, listeners, and browser testing
+- [Requirement-CG](https://github.com/surajraje096/Requirement-CG) — requirement analysis and QA-focused reporting interface
+- [MacProjects](https://github.com/surajraje096/MacProjects) — collection of independent application and automation projects
 
-### VisionTune — Image model optimization
-- Quantized and pruned CNNs for mobile inference; achieved 3x speedup with <2% accuracy loss.
-- Repo: /replace-with-repo-link
+## Contact
 
-### ChatAssist — Retrieval-augmented chatbot
-- RAG system using dense retrieval (FAISS) + transformer-based re-ranker for knowledge-grounded replies.
-- Demo: /replace-with-demo-link
-
-(Replace the above with 3–6 of your best projects — include short bullets, links, and one measurable result.)
-
----
-
-## 📈 GitHub Stats
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=surajraje096&layout=compact&hide=Jupyter%20Notebook)
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=surajraje096&theme=dark)
-
----
-
-## 📚 Writing & Talks
-- Blog: /replace-with-blog-link — "Optimizing Transformer Inference for Edge Devices"
-- Talk: "Deploying ML Models as Scalable Microservices" — Conference 2025
-
----
-
-## 🤝 Open to
-- Collaboration on ML/AI projects
-- Mentoring juniors in ML engineering
-- Short-term freelance consulting (model optimization, MLOps)
-
----
-
-## 🔗 Quick links
-- Resume: /replace-with-resume-link
-- Projects: https://github.com/surajraje096?tab=repositories
-- Contact: suraj@example.com
+[LinkedIn](https://www.linkedin.com/in/suraj-patil-7b2b4a1a6/) · [GitHub repositories](https://github.com/surajraje096?tab=repositories)
